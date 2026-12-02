@@ -21,12 +21,13 @@ const PROVIDER_TOKEN = '128232174';
 
 const CAMPAIGNS = {
   liz: 'liz',
+  samuel: 'samuel',
 };
 
 // Vercel reads this statically: keep it a plain literal, one entry per
 // CAMPAIGNS key.
 export const config = {
-  matcher: ['/liz'],
+  matcher: ['/liz', '/samuel'],
 };
 
 const appStoreUrl = (ct) =>
